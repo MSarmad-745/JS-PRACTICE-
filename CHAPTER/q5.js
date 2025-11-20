@@ -1,0 +1,1 @@
+alert("Hello ... I can Run Js through My Web Browser's Console");

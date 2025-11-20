@@ -1,0 +1,1 @@
+alert("Welcome to JsLand \n Happy Codding!");
