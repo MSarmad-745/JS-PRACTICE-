@@ -1,0 +1,10 @@
+var age =(21);
+alert("I am " + age + " Years Old");
+var visit =5;
+alert("You have this site " + visit + " times");
+var birthYear = 2004;
+document.write("My birth year is " + birthYear + "<br>" + "Data type of my declared variable is " + typeof(birthYear)+"<br>");
+var visitorName = "John Doe";
+var productTitle = "T-shirt";
+var quantity = 5;
+document.write(visitorName + " ordered " + quantity + " " + productTitle + "(s) on XYZ Clothing store.");
